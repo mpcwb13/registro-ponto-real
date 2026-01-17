@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Registro de Ponto</title>
+</head>
+<body>
+
+<div class="container">
+    <div class="titulo">Bater Ponto</div>
+    <div class="subtitulo">Registre o ponto no sistema.</div>
+
+    <div class="conteudo">
+
+        <div class="area-camera" id="cameraArea">
+            <video id="video" autoplay></video>
+            <img id="preview">
+            <canvas id="canvas" style="display:none;"></canvas>
+            <br>
+            <button id="buttonFoto">Tirar Foto</button>
+            <button id="buttonConfirmarFoto">Confirmar Foto</button>
+        </div>
+
+        <div class="area-info">
+            <div>
+                <div class="data">Terça-Feira</div>
+                <div class="hora">12:32</div>
+                <div>21/02/2026</div>
+
+                <div class="checkbox">
+                    <label>
+                        <input type="checkbox" id="usarFoto">
+                        Tirar foto para bater ponto
+                    </label>
+                </div>
+            </div>
+
+            <button id="buttonRegistrar">Registrar Ponto</button>
+        </div>
+
+    </div>
+
+    <div id="resultado"></div>
+</div>
+    <script src="script.js"></script>
+</body>

@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.titulo {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.conteudo {
+    display: flex;
+    gap: 30px;
+}
+
+.area-camera {
+    flex: 2;
+    background-color: #000;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+}
+
+.area-camera video,
+.area-camera img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.area-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.data {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.hora {
+    font-size: 48px;
+    color: #007bff;
+    margin: 5px 0;
+}
+
+.checkbox {
+    margin: 20px 0;
+}
+
+button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#resultado {
+    margin-top: 20px;
+}
